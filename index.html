@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TQ Tennis Player Lookup — Chrome Extension</title>
+<meta name="description" content="Look up Tennis Québec players by name or member ID: national rankings, career record, full match history and head-to-head results in one side-panel view.">
+<style>
+  :root { --green: #0b6e4f; --ink: #1f2328; --mut: #57606a; --line: #e5e9ee; --bg: #f6f8fa; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", sans-serif; margin: 0; color: var(--ink); line-height: 1.65; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px 64px; }
+  header { text-align: center; padding: 56px 20px 8px; }
+  .mark { display: inline-block; background: var(--green); color: #fff; font-weight: 700; font-size: 26px; border-radius: 16px; padding: 14px 20px; }
+  h1 { font-size: 30px; margin: 16px 0 6px; }
+  .tag { color: var(--mut); font-size: 17px; max-width: 640px; margin: 0 auto; }
+  h2 { font-size: 20px; margin: 40px 0 10px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+  @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+  .feat { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fff; }
+  .feat b { display: block; margin-bottom: 4px; }
+  .feat span { color: var(--mut); font-size: 14.5px; }
+  ol, ul { padding-left: 22px; }
+  code { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 13.5px; }
+  .note { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; color: var(--mut); font-size: 14.5px; margin-top: 36px; }
+  footer { text-align: center; color: var(--mut); font-size: 14px; margin-top: 40px; }
+  a { color: var(--green); }
+</style>
+</head>
+<body>
+<header>
+  <span class="mark">TQ</span>
+  <h1>TQ Tennis Player Lookup</h1>
+  <p class="tag">One lookup for Tennis Québec players: search by name or member ID and see national rankings, career record, full match history and head-to-head results in a single side-panel view.</p>
+</header>
+
+<div class="wrap">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="feat"><b>Search by name or member ID</b><span>The site's own fuzzy matching handles partial names; a picker shows member ID and club when several players match.</span></div>
+    <div class="feat"><b>Player card</b><span>National rankings by age category with points, career and current-year singles/doubles records, recent form, and titles &amp; finals.</span></div>
+    <div class="feat"><b>Match history</b><span>Every recorded match grouped by tournament, with scores and a year filter. Walkovers are flagged and excluded from the summary, matching the site's official counting. Long lists paginate with "show more".</span></div>
+    <div class="feat"><b>Head-to-head &amp; opponents table</b><span>Full head-to-head against any opponent — click a name in the match list or the opponents table, or type a name or member ID.</span></div>
+  </div>
+
+  <h2>How it works</h2>
+  <p>Everything runs in your browser. When you search, the extension fetches the player's public pages from <code>tq.tournamentsoftware.com</code> — profile, rankings, tournament history by year, head-to-head — and renders them in the side panel. There is no server, no account, and nothing is stored.</p>
+
+  <h2>Install</h2>
+  <ol>
+    <li><b>Chrome Web Store:</b> listing in preparation.</li>
+    <li><b>Load unpacked:</b> download this repository, open <code>chrome://extensions</code>, enable Developer mode, click <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>. Click the toolbar icon to open the side panel.</li>
+  </ol>
+
+  <h2>Privacy</h2>
+  <p>The extension collects no personal data, has no analytics or tracking, and stores nothing on your device. Full details: <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <div class="note"><b>Unofficial tool.</b> Not affiliated with or endorsed by Tennis Québec or Tournament Software. All data comes from the public website and belongs to its operators; the source site is authoritative.</div>
+
+  <footer>Source code: <a href="https://github.com/daninmontreal/tq-tennis-lookup">GitHub repository</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</div>
+</body>
+</html>
