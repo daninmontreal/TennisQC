@@ -1,0 +1,1 @@
+{"action":{"default_title":"TQ 网球选手查询"},"background":{"service_worker":"background.js"},"description":"按姓名或会员号查询 Tennis Québec (tournamentsoftware) 选手的全国排名、比赛记录和交手记录","host_permissions":["https://tq.tournamentsoftware.com/*"],"manifest_version":3,"name":"TQ 网球选手查询","permissions":["sidePanel"],"side_panel":{"default_path":"panel.html"},"version":"1.1.0"}

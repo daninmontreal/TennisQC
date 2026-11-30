@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="panel.css">
+<title>TQ 网球选手查询</title>
+</head>
+<body>
+  <div class="searchbar">
+    <input id="q" type="text" placeholder="选手姓名或会员号，例如 Alex Tremblay 或 12345678" autocomplete="off">
+    <button id="go" class="primary">查询</button>
+  </div>
+  <div id="status" class="status"></div>
+
+  <div id="chooserCard" class="card hidden">
+    <div class="card-title">找到多位选手，点选一位</div>
+    <div id="chooserList"></div>
+  </div>
+
+  <div id="playerCard" class="card hidden">
+    <div class="pname" id="pName"></div>
+    <div class="psub" id="pSub"></div>
+    <div class="chiprow" id="rankChips"></div>
+    <div class="chiprow" id="statChips"></div>
+    <div id="formRow" class="formrow"></div>
+    <div id="titlesBox" class="titles"></div>
+  </div>
+
+  <div id="h2hCard" class="card hidden">
+    <div class="card-title">交手记录</div>
+    <div class="searchbar">
+      <input id="h2hQ" type="text" placeholder="对手姓名或会员号" autocomplete="off">
+      <button id="h2hGo">查询</button>
+    </div>
+    <div id="h2hChooser"></div>
+    <div id="h2hResult"></div>
+  </div>
+
+  <div id="listCard" class="card hidden">
+    <div class="listhead">
+      <span id="listTitle">比赛记录</span>
+      <span class="yearfilter">年份 <input id="year" type="text" inputmode="numeric" placeholder="全部"></span>
+    </div>
+    <div id="listSummary" class="listsummary"></div>
+    <div id="tournList"></div>
+    <div id="freqBox" class="freq"></div>
+  </div>
+
+<script src="panel.js"></script>
+</body>
+</html>
